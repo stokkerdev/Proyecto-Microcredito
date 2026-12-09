@@ -22,7 +22,7 @@ export const mockRiskApplication = {
     hasExistingDebts: true,
     monthlyDebtPayments: 350000,
   },
-  policy: { id: "policy-001", name: "Política de microcrédito general", version: 2026, maximumAmount: 10000000, maximumTermMonths: 24, maxDebtRatio: 0.4 },
+  policy: { id: "policy-001", name: "Política de microcrédito general", version: "2026.11", maximumAmount: 10000000, maximumTermMonths: 24, maxDebtRatio: 0.4, minimumDelinquencyWaitDays: 30 },
   evaluation: { monthlyIncome: 4200000, monthlyExpenses: 1900000, existingObligations: 350000, estimatedInstallment: 345000, debtToIncomeRatio: 0.164, result: "REVIEW", observations: "La capacidad mensual es positiva. Se requiere validar estabilidad de ingresos y soportes de la actividad económica." },
 };
 
